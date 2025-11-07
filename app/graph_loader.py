@@ -108,7 +108,7 @@ class RecipeGraph:
             filter_parts.append(f'FILTER(LCASE(?dietLabelFilter) = LCASE("{diet}"))')
             
         if max_total_time is not None:
-            filter_parts.append(f'FILTER(xsd:integer(?totalTime) <= {max_total_time})')
+            filter_parts.append(f'FILTER(BOUND(?totalTime) && xsd:integer(?totalTime) <= {max_total_time})')
 
         where_block = "\n".join(where_parts)
         filter_block = "\n".join(filter_parts)

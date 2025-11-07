@@ -4,7 +4,6 @@ const form = document.getElementById("search-form");
 const ingredientInput = document.getElementById("ingredient");
 const cuisineSelect = document.getElementById("cuisine");
 const dietSelect = document.getElementById("diet");
-const maxTimeInput = document.getElementById("max-time");
 const resetButton = document.getElementById("reset-btn");
 const resultsList = document.getElementById("results");
 const loadingIndicator = document.getElementById("loading");
@@ -209,9 +208,6 @@ async function performSearch(event) {
   }
   if (dietSelect.value) {
     params.set("diet", dietSelect.value);
-  }
-  if (maxTimeInput.value) {
-    params.set("maxTime", maxTimeInput.value);
   }
 
   try {

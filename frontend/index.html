@@ -8,15 +8,15 @@
   </head>
   <body>
     <header class="app-header">
-      <h1>Semantic Food Recipe Finder</h1>
-      <p>Query the knowledge graph for recipes that match your dietary needs.</p>
+      <h1>🍳 Culinary Knowledge Explorer</h1>
+      <p>Discover delicious recipes through intelligent semantic search.</p>
     </header>
     <main class="app-main">
       <section class="search-panel">
         <form id="search-form" class="search-form">
           <div class="form-group">
             <label for="ingredient">Ingredient contains</label>
-            <input id="ingredient" name="ingredient" placeholder="e.g. lentils" />
+            <input id="ingredient" name="ingredient" />
           </div>
           <div class="form-group">
             <label for="cuisine">Cuisine</label>
@@ -29,10 +29,6 @@
             <select id="diet" name="diet">
               <option value="">Any</option>
             </select>
-          </div>
-          <div class="form-group">
-            <label for="max-time">Max total time (minutes)</label>
-            <input id="max-time" name="maxTime" type="number" min="0" step="5" placeholder="e.g. 45" />
           </div>
           <div class="form-actions">
             <button type="submit">Search</button>
@@ -67,7 +63,7 @@
       </aside>
     </main>
     <footer class="app-footer">
-      <p>© 2025 Semantic Recipe Finder</p>
+      <p>© 2025 Culinary Knowledge Explorer</p>
     </footer>
     <script src="/assets/app.js" type="module"></script>
   </body>
